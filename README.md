@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Aplikasi Arsip Surat Kelurahan Karangduren
 
 Aplikasi web untuk mengelola arsip surat-surat resmi di Kelurahan Karangduren, Kecamatan Pakisaji. Dibangun menggunakan Laravel 12 dengan interface yang user-friendly untuk memudahkan petugas kelurahan dalam mengarsipkan, mencari, dan mengelola dokumen surat.
@@ -267,3 +268,6 @@ chmod -R 775 bootstrap/cache/
 
 **Dibuat dengan ❤️ untuk Kelurahan Karangduren**
 # Web_kelurahan
+=======
+# website_kelurahan
+>>>>>>> b5c75926cf33706b6ac1cea8b033019aab15f0b6
