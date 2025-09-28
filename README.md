@@ -260,11 +260,12 @@ chmod -R 775 bootstrap/cache/
 
 ### Screenshot
 
-![Login](image-3.png)
-![Register](image-4.png)
-![Dashboard](image.png)
-![Karegori](image-1.png)
-![About](image-2.png)
+![Login](image1.png)
+![Register](image2.png)
+![Dashboard](image3.png)
+![Karegori](image4.png)
+![About](image5.png)
+![Lihat](image6.png)
 
 **Dibuat dengan ❤️ untuk Kelurahan Karangduren**
 # Web_kelurahan
