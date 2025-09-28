@@ -76,7 +76,7 @@
                         @else
                             <span class="px-2 py-1 bg-red-100 text-red-800 text-xs rounded">Laravel 12</span>
                             <span class="px-2 py-1 bg-blue-100 text-blue-800 text-xs rounded">MySQL</span>
-                            <span class="px-2 py-1 bg-green-100 text-green-800 text-xs rounded">Tailwind CSS</span>
+                            <span class="px-2 py-1 bg-green-100 text-green-800 text-xs rounded">CSS</span>
                             <span class="px-2 py-1 bg-purple-100 text-purple-800 text-xs rounded">PHP 8.x</span>
                         @endif
                     </div>

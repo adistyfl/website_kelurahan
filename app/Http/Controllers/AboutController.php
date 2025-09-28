@@ -31,7 +31,7 @@ class AboutController extends Controller
             'technologies' => [
                 ['name' => 'Laravel 12', 'color' => 'red'],
                 ['name' => 'MySQL', 'color' => 'blue'],
-                ['name' => 'Tailwind CSS', 'color' => 'green'],
+                ['name' => 'CSS', 'color' => 'green'],
                 ['name' => 'PHP 8.x', 'color' => 'purple']
             ]
         ];
